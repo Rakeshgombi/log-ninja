@@ -17,6 +17,7 @@
     "bugs": {
         "url": "https://github.com/Rakeshgombi/log-ninja/issues"
     },
+    "icon": "images/log-ninja-logo.png",
     "keywords": [
         "logging",
         "debugging",
