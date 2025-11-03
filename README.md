@@ -119,7 +119,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Issues
 
-If you encounter any issues or have feature requests, please file them in the [GitHub Issues](https://github.com/rakeshgombi/log-ninja/issues) section.
+If you encounter any issues or have feature requests, please file them in the [GitHub Issues](https://github.com/Rakeshgombi/log-ninja/issues) section.
 
 ---
 
