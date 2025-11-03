@@ -1,33 +1,38 @@
-# LogNinja VS Code Extension
+# Log Ninja
 
-LogNinja is a stealthy and efficient VS Code extension that automatically generates logging statements for selected variables in multiple programming languages. When you select a variable and press `Ctrl+Shift+L` (or `Cmd+Shift+L` on Mac), it silently strikes with a contextual log statement placed exactly where it should be.
+Generate contextual logging statements for selected variables with a single keyboard shortcut. Supports 13+ programming languages with zero configuration.
+
+## Quick Start
+
+1. Select a variable in your code
+2. Press `Ctrl+Shift+L` (or `Cmd+Shift+L` on Mac)
+3. A contextual log statement appears below your selection
 
 ## Features
 
-- 🥷 **Stealthy Logging**: Generate log statements with ninja-like precision and speed
 - 🎯 **Smart Detection**: Automatically detects file type and generates appropriate syntax
-- 📍 **Contextual Information**: Includes file name, line number, file type, and variable name
+- 📍 **Contextual Information**: Includes file name, line number, and variable name
 - 🌐 **Multi-Language Support**: Supports 13+ programming languages
 - ⚡ **Flexible Selection**: Works with selected text or word at cursor position
-- 📝 **Smart Indentation**: Maintains proper code indentation and block placement
+- 🚀 **Zero Configuration**: Works immediately after installation
 
-## Supported Languages
+## 📋 Supported Languages
 
-| Language   | Log Statement | File Extension |
-|------------|---------------|----------------|
-| TypeScript | `console.log` | .ts |
-| JavaScript | `console.log` | .js |
-| Python | `print` | .py |
-| Java | `System.out.println` | .java |
-| C# | `Console.WriteLine` | .cs |
-| C++ | `std::cout` | .cpp |
-| C | `printf` | .c |
-| Go | `fmt.Printf` | .go |
-| Rust | `println!` | .rs |
-| PHP | `echo` | .php |
-| Ruby | `puts` | .rb |
-| Kotlin | `println` | .kt |
-| Swift | `print` | .swift |
+| Language   | Log Statement | File Extension | Example Output |
+|------------|---------------|----------------|----------------|
+| TypeScript | `console.log` | `.ts` | `console.log('[TS] file.ts:10 - variable:', variable);` |
+| JavaScript | `console.log` | `.js` | `console.log('[JS] file.js:10 - variable:', variable);` |
+| Python | `print` | `.py` | `print(f'[PY] file.py:10 - variable: {variable}')` |
+| Java | `System.out.println` | `.java` | `System.out.println("[JAVA] File.java:10 - variable: " + variable);` |
+| C# | `Console.WriteLine` | `.cs` | `Console.WriteLine($"[CS] File.cs:10 - variable: {variable}");` |
+| C++ | `std::cout` | `.cpp` | `std::cout << "[CPP] file.cpp:10 - variable: " << variable << std::endl;` |
+| C | `printf` | `.c` | `printf("[C] file.c:10 - variable: %s\\n", variable);` |
+| Go | `fmt.Printf` | `.go` | `fmt.Printf("[GO] file.go:10 - variable: %v\\n", variable)` |
+| Rust | `println!` | `.rs` | `println!("[RUST] file.rs:10 - variable: {:?}", variable);` |
+| PHP | `echo` | `.php` | `echo "[PHP] file.php:10 - variable: " . $variable . "\\n";` |
+| Ruby | `puts` | `.rb` | `puts "[RUBY] file.rb:10 - variable: #{variable}"` |
+| Kotlin | `println` | `.kt` | `println("[KOTLIN] file.kt:10 - variable: $variable")` |
+| Swift | `print` | `.swift` | `print("[SWIFT] file.swift:10 - variable: \\(variable)")` |
 
 ## Usage
 
@@ -41,9 +46,9 @@ LogNinja is a stealthy and efficient VS Code extension that automatically genera
 2. Press `Ctrl+Shift+L` (Windows/Linux) or `Cmd+Shift+L` (Mac)
 3. The extension will detect the word at cursor and generate a log statement
 
-### Example Output
+## Examples
 
-**JavaScript/TypeScript:**
+**JavaScript:**
 ```javascript
 const userName = "John Doe";
 console.log('[JS] example.js:5 - userName:', userName);
@@ -55,67 +60,12 @@ user_name = "John Doe"
 print(f'[PY] example.py:5 - user_name: {user_name}')
 ```
 
-**Java:**
-```java
-String userName = "John Doe";
-System.out.println("[JAVA] Example.java:5 - userName: " + userName);
-```
+## Keyboard Shortcut
 
-## Installation
+- `Ctrl+Shift+L` (Windows/Linux)
+- `Cmd+Shift+L` (macOS)
 
-### From VS Code Marketplace
-1. Open VS Code
-2. Go to Extensions (`Ctrl+Shift+X`)
-3. Search for "LogNinja"
-4. Click Install
-
-### From Source
-1. Clone this repository
-2. Run `npm install`
-3. Run `npm run compile`
-4. Press `F5` to run the extension in a new Extension Development Host window
-
-## Keyboard Shortcuts
-
-| Shortcut | Action |
-|----------|--------|
-| `Ctrl+Shift+L` (Windows/Linux) | Generate log statement |
-| `Cmd+Shift+L` (Mac) | Generate log statement |
-
-## Commands
-
-You can also access the functionality through the Command Palette (`Ctrl+Shift+P`):
-- `LogNinja: Generate Log Statement`
-
-## Configuration
-
-Currently, LogNinja works out of the box with default configurations for each supported language. Future versions will include customizable log formats and additional language support.
-
-## Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request. For major changes, please open an issue first to discuss what you would like to change.
-
-### Development Setup
-
-1. Clone the repository
-2. Run `npm install`
-3. Open in VS Code
-4. Press `F5` to run the extension in a new Extension Development Host window
-5. Make your changes and test
-6. Submit a Pull Request
-
-## Changelog
-
-### 0.0.1
-- Initial release
-- Support for 13+ programming languages
-- Keyboard shortcut support (`Ctrl+Shift+L`)
-- Contextual log statements with file information
-- Smart variable detection
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+Or use Command Palette: **Log Ninja: Generate Log Statement**
 
 ## Issues
 
@@ -123,4 +73,12 @@ If you encounter any issues or have feature requests, please file them in the [G
 
 ---
 
-**Strike swiftly and debug efficiently with LogNinja! 🥷⚡**
+<div align="center">
+
+**🥷 Strike swiftly, debug efficiently with Log Ninja! ⚡**
+
+*Made with ❤️ for developers who love clean, contextual logging*
+
+[⬆ Back to Top](#log-ninja-vs-code-extension)
+
+</div>

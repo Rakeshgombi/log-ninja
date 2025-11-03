@@ -7,7 +7,7 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 ## [0.0.1] - 2025-11-03
 
 ### Added
-- Initial release of LogNinja
+- Initial release of Log Ninja
 - Support for 13+ programming languages
 - Smart parameter detection and block placement
 - Contextual log statements with file information
